@@ -2,6 +2,7 @@
 !*.*
 !snapshots/
 *.o
+.DS_Store
 ggml-common.h
 **/*.swp
 !peg-parser
